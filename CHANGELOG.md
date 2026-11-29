@@ -2,6 +2,16 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.31 (2026-11-30)
+
+- Tab Superadmin didesain ulang jadi tiga bagian: Member, Voucher, dan Alat.
+- Member: kartu tiap Admin, yang bermasalah di atas, dengan tombol Intip dashboard dan Atur batas sensor.
+- Voucher: buat voucher langsung, filter status, dan salin kode.
+- Alat: jumlah alat tersedia, disewa, nonaktif, dan terkunci, dengan daftar yang bisa difilter.
+- Menu lain (Kelola pengguna, Jadwal perawatan, Telegram & backup, Akun alat) dipindah ke bagian Lainnya.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
+
 ## v0.2.30 (2026-11-30)
 
 - Login tidak lagi tertahan di "Memproses..." tanpa akhir. Kalau server tidak merespons dalam 20 detik, muncul pesan yang jelas dan bisa dicoba lagi. Percobaan ini tidak dihitung sebagai password salah.
