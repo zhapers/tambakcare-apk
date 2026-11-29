@@ -2,6 +2,15 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.33 (2026-11-30)
+
+- Riwayat: ringkasan per sensor (rata-rata, terendah, tertinggi, berapa kali di luar batas).
+- Riwayat: filter sensor dan pilihan Hanya di luar batas.
+- Perawatan: ringkasan Terlambat, Hari ini, Minggu ini, dan Selesai minggu ini.
+- Perawatan: filter Semua, Terlambat, Hari ini, Selesai. Tugas terlambat tampil paling atas.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
+
 ## v0.2.32 (2026-11-30)
 
 - Halaman login baru dengan pilihan Masuk | Daftar.
