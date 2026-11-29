@@ -2,6 +2,12 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.29 (2026-11-29)
+
+- Perbaikan aplikasi yang kadang tertahan di layar loading saat dibuka. Kalau pemeriksaan akun ke server lebih dari 10 detik, aplikasi lanjut memakai data akun yang tersimpan di HP, atau meminta login ulang dengan pesan yang jelas.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
+
 ## v0.2.28 (2026-11-12)
 
 - Akun bisa dihapus sendiri dari Pengaturan. Ketik HAPUS untuk konfirmasi. Kalau sudah lama login, aplikasi minta password lagi.
