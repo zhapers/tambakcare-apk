@@ -2,6 +2,17 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.32 (2026-11-30)
+
+- Halaman login baru dengan pilihan Masuk | Daftar.
+- Daftar akun langsung dari aplikasi: verifikasi email, lalu tukar kode sewa untuk aktivasi.
+- Tambah Lupa password? untuk kirim email reset.
+- Menu bawah menyesuaikan peran: Pekerja, Petambak (ada tab Tambak), dan Superadmin (Member, Voucher, Alat, Akun).
+- Superadmin bisa Intip dashboard Petambak, lalu Kembali lewat banner atau tombol back.
+- Label peran diperbaiki: Pekerja, Petambak, Superadmin.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
+
 ## v0.2.31 (2026-11-30)
 
 - Tab Superadmin didesain ulang jadi tiga bagian: Member, Voucher, dan Alat.
