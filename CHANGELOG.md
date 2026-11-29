@@ -2,6 +2,15 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.30 (2026-11-30)
+
+- Login tidak lagi tertahan di "Memproses..." tanpa akhir. Kalau server tidak merespons dalam 20 detik, muncul pesan yang jelas dan bisa dicoba lagi. Percobaan ini tidak dihitung sebagai password salah.
+- Layar loading yang lebih dari 15 detik kini menampilkan tombol Coba lagi dan Keluar.
+
+Kalau login sering tertahan, coba perbarui Layanan Google Play di HP, lalu ganti jaringan.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
+
 ## v0.2.29 (2026-11-29)
 
 - Perbaikan aplikasi yang kadang tertahan di layar loading saat dibuka. Kalau pemeriksaan akun ke server lebih dari 10 detik, aplikasi lanjut memakai data akun yang tersimpan di HP, atau meminta login ulang dengan pesan yang jelas.
