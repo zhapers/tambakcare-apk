@@ -2,6 +2,13 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.34 (2026-11-30)
+
+- Email verifikasi dan reset password kini dikirim dari TambakCare (noreply@tambakcare.my.id) dengan tampilan baru berbahasa Indonesia.
+- Kalau terlalu sering meminta email, muncul pesan untuk mencoba lagi nanti.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
+
 ## v0.2.33 (2026-11-30)
 
 - Riwayat: ringkasan per sensor (rata-rata, terendah, tertinggi, berapa kali di luar batas).
