@@ -2,6 +2,14 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.35 (2026-12-01)
+
+- Akun yang belum aktif bisa membuka "Lihat preview aplikasi" untuk mencoba Beranda, Riwayat, dan Perawatan dengan data contoh.
+- Beli voucher dari dalam aplikasi: pilih paket, transfer sesuai instruksi, lalu tunggu persetujuan admin.
+- "Pesanan saya" menampilkan status pesanan. Setelah disetujui, kode voucher langsung bisa ditukar.
+- Form Daftar menolak alamat email @tambakcare.com.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
 ## v0.2.34 (2026-11-30)
 
 - Email verifikasi dan reset password kini dikirim dari TambakCare (noreply@tambakcare.my.id) dengan tampilan baru berbahasa Indonesia.
