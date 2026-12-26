@@ -2,6 +2,13 @@
 
 Semua perubahan aplikasi Android TambakCare. Unduh APK terbaru di halaman [Releases](https://github.com/zhapers/tambakcare-apk/releases/latest).
 
+## v0.2.36 (2026-12-26)
+
+- Dukungan role ROOT sebagai Superadmin utama, termasuk klaim baru dan transisi dari SUPERADMIN tier high lama.
+- SUPERADMIN tanpa tier atau dengan tier low tetap memakai hak Superadmin biasa.
+- Kolom Token bot dan Webhook URL tidak lagi menerima autofill dari password manager.
+
+Update dari dalam aplikasi atau pasang langsung di atas versi lama, tidak perlu uninstall.
 ## v0.2.35 (2026-12-01)
 
 - Akun yang belum aktif bisa membuka "Lihat preview aplikasi" untuk mencoba Beranda, Riwayat, dan Perawatan dengan data contoh.
